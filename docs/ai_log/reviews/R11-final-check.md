@@ -1,0 +1,15 @@
+# R11 — Final submission check
+
+1. **MAJOR — `report.pdf`, page 3:** The cloud limitation reports Gemini's dev smoke as “12/12 parsed and correct” while saying no cloud accuracy is claimed. The count is supported by the smoke run but is an explicit cloud correctness result, contrary to the requested no-cloud-accuracy wording. **Fix:** say only that the 12-item dev integration smoke completed; retain detailed counts in the clearly labelled diagnostic record if needed.
+
+2. **MAJOR — `docs/ai_log/step3-cloud-reference.md:15–19`, `report.pdf` page 2, `README.md:133–135`:** The saved formal-run artifacts establish rate-limited errors and budget exhaustion, but do not retain the quoted 429 body or other independent evidence of a 20-requests-per-day limit; the document itself says error bodies are not stored. The precise quota and causal attribution cannot be verified from the requested evidence. **Fix:** include a sanitized, attributable quota response or log without credentials, or qualify the limit and cause as reported observations rather than independently verified facts.
+
+3. **MINOR — `slides.pdf`, pages 1–9:** The deck does not mention the incomplete Gemini attempt or the aborted Gemma preflight, although the final-check requirement asks for Gemini/Gemma to be shown as incomplete. A presentation reader cannot see this limitation. **Fix:** add a short limitation identifying both as incomplete and unscored.
+
+4. **MINOR — `report.pdf`, page 2, Table A:** Both synthetic baseline rows display parse rate `1.000` immediately above text saying parse rate is not applicable to synthetic baselines. The table and its explanatory note contradict each other. **Fix:** render `n/a` for the two baseline parse-rate cells.
+
+**Verified:** The local accuracy, counts, coverage, confidence intervals and displayed latency values agree with `runs/433a29021ba7` at displayed precision; the earlier majority value in README is explicitly identified as superseded history, not a current result. The formal cloud predictions contain 10 `ok` and 275 `error` records, with the stated 171/103/1 error breakdown; the smoke contains 12 dev predictions, all `ok` and correct. The formal sample hash, dataset revision, prompt and decoding match the reported local run. All 18 listed `submission/artifacts/SHA256SUMS` entries verify, and `gemini_incomplete` is explicitly labelled incomplete and not a score. No stale “96 tests” or “tree dirty” claim was found in the inspected current README or PDF text.
+
+**Credential check:** Scanned tracked files and submission files, including extracted PDF text, without printing any matches: no full key-shaped prefix match or key-assignment value was found. The literal prefix occurs only in `SPEC.md` as part of the documented scan pattern. The key environment variable was absent from the reviewer process, so an exact environment-value comparison could not be performed; absence of that exact value is not independently verified.
+
+**Verdict: PASS-WITH-FINDINGS**

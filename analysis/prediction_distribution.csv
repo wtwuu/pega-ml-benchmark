@@ -1,0 +1,17 @@
+model,letter,count,share,gold_count
+qwen2.5-1.5b-instruct,A,83,0.2912,70
+qwen2.5-1.5b-instruct,B,66,0.2316,79
+qwen2.5-1.5b-instruct,C,84,0.2947,67
+qwen2.5-1.5b-instruct,D,51,0.1789,69
+smollm2-360m-instruct,A,34,0.1193,70
+smollm2-360m-instruct,B,89,0.3123,79
+smollm2-360m-instruct,C,131,0.4596,67
+smollm2-360m-instruct,D,23,0.0807,69
+random_baseline,A,96,0.3368,70
+random_baseline,B,68,0.2386,79
+random_baseline,C,58,0.2035,67
+random_baseline,D,63,0.2211,69
+majority_baseline,A,0,0.0,70
+majority_baseline,B,285,1.0,79
+majority_baseline,C,0,0.0,67
+majority_baseline,D,0,0.0,69

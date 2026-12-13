@@ -1,0 +1,70 @@
+{
+  "_source": "<local path redacted>",
+  "dataset": {
+    "config": "all",
+    "name": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "split": "test"
+  },
+  "decoding": {
+    "max_tokens": 8,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "models": [
+    {
+      "backend": "random",
+      "key": "random_baseline",
+      "seed": 20261213
+    },
+    {
+      "backend": "local_hf",
+      "key": "qwen2.5-1.5b-instruct",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "scoring_mode": "generate"
+    },
+    {
+      "backend": "local_hf",
+      "key": "smollm2-360m-instruct",
+      "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "scoring_mode": "generate"
+    },
+    {
+      "api_key_env": "GEMINI_API_KEY",
+      "backend": "openai_compat",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "key": "gemini-2.0-flash",
+      "model": "gemini-2.0-flash"
+    },
+    {
+      "backend": "majority",
+      "key": "majority_baseline",
+      "source_split": "dev"
+    }
+  ],
+  "paths": {
+    "cache": "cache/v2_fresh",
+    "runs": "runs"
+  },
+  "prompt": {
+    "id": "zs_v1",
+    "shots": 0
+  },
+  "runtime": {
+    "device": "cpu",
+    "limit": null,
+    "max_prompt_tokens": 4096,
+    "max_retries": 3,
+    "offline": true,
+    "request_budget": 400,
+    "retry_errors": false,
+    "timeout_s": 60
+  },
+  "sample": {
+    "k_per_subject": 5,
+    "preset": "main",
+    "seed": 20261213
+  }
+}

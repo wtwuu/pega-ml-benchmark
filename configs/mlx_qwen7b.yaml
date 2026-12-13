@@ -1,0 +1,31 @@
+# MLX backend experiment (branch exp/mlx-backend). Same 285 items / prompt / decoding as main.yaml.
+# Backend, device and 4-bit quantisation differ from the CPU fp32 models: latency is not comparable on size alone.
+sample:
+  preset: main
+  k_per_subject: 5
+  seed: 20261213
+dataset:
+  name: cais/mmlu
+  config: all
+  split: test
+  revision: c30699e8356da336a370243923dbaf21066bb9fe
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8
+runtime:
+  device: auto
+  timeout_s: 120
+  max_retries: 0
+  request_budget: 400
+  max_prompt_tokens: 4096
+  offline: true
+models:
+  - key: mlx-qwen2.5-7b-instruct-4bit
+    backend: mlx_lm
+    model_id: mlx-community/Qwen2.5-7B-Instruct-4bit
+    revision: c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed
+    scoring_mode: generate
+paths:
+  runs: runs
+  cache: cache/mlx_qwen7b

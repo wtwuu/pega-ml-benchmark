@@ -1,0 +1,48 @@
+{
+  "_source": "<local path redacted>",
+  "dataset": {
+    "config": "all",
+    "name": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "split": "test"
+  },
+  "decoding": {
+    "max_tokens": 8,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "models": [
+    {
+      "api_key_env": "GEMINI_API_KEY",
+      "backend": "openai_compat",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "key": "gemini-3.8-flash",
+      "max_tokens": 2048,
+      "min_interval_s": 1.0,
+      "model": "gemini-3.8-flash"
+    }
+  ],
+  "paths": {
+    "cache": "cache/gemini_main",
+    "runs": "runs"
+  },
+  "prompt": {
+    "id": "zs_v1",
+    "shots": 0
+  },
+  "runtime": {
+    "device": "cpu",
+    "limit": null,
+    "max_prompt_tokens": 4096,
+    "max_retries": 3,
+    "offline": false,
+    "request_budget": 700,
+    "retry_errors": false,
+    "timeout_s": 180
+  },
+  "sample": {
+    "k_per_subject": 5,
+    "preset": "main",
+    "seed": 20261213
+  }
+}

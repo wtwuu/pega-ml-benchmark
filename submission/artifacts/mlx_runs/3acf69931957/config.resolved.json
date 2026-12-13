@@ -1,0 +1,46 @@
+{
+  "_source": "<local path redacted>",
+  "dataset": {
+    "config": "all",
+    "name": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "split": "test"
+  },
+  "decoding": {
+    "max_tokens": 8,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "models": [
+    {
+      "backend": "mlx_lm",
+      "key": "mlx-phi-4-4bit",
+      "model_id": "mlx-community/phi-4-4bit",
+      "revision": "fc0f8f23d369dc29b55cad1d65cb5bf0dcbee910",
+      "scoring_mode": "generate"
+    }
+  ],
+  "paths": {
+    "cache": "cache/mlx_phi4",
+    "runs": "runs"
+  },
+  "prompt": {
+    "id": "zs_v1",
+    "shots": 0
+  },
+  "runtime": {
+    "device": "auto",
+    "limit": null,
+    "max_prompt_tokens": 4096,
+    "max_retries": 0,
+    "offline": true,
+    "request_budget": 400,
+    "retry_errors": false,
+    "timeout_s": 120
+  },
+  "sample": {
+    "k_per_subject": 5,
+    "preset": "main",
+    "seed": 20261213
+  }
+}

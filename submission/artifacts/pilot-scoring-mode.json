@@ -1,0 +1,29 @@
+{
+  "pilot": "Qwen2.5-1.5B-Instruct, 57 stratified items, zero-shot, identical prompt zs_v1, temperature 0",
+  "n": 57,
+  "arms": {
+    "logprob": {
+      "run_id": "bfb030b454fa",
+      "accuracy": 0.5965,
+      "parse_rate": 1.0,
+      "unparseable": 0,
+      "latency_ms": {
+        "mean": 1139.4,
+        "median": 1048.2
+      }
+    },
+    "generation": {
+      "run_id": "8307aba96800",
+      "accuracy": 0.6316,
+      "parse_rate": 1.0,
+      "unparseable": 0,
+      "latency_ms": {
+        "mean": 1186.3,
+        "median": 1158.7
+      }
+    }
+  },
+  "disagreements": 3,
+  "gate_rule": "logprob becomes the main table only if accuracy is within 2pp of generation AND at least 3x faster",
+  "gate_outcome": "NOT met: logprob is 3.5pp lower and no faster (1.14s vs 1.19s per item)"
+}

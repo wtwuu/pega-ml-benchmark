@@ -1,0 +1,121 @@
+{
+  "created_at": "2026-12-13T13:44:15Z",
+  "device": "cpu",
+  "effective_config_sha256": "433a29021ba788754c73e8dca4f346e9c8e5fee4686782e6aacf408a78b16c60",
+  "exit_code": 0,
+  "git": {
+    "branch": "main",
+    "commit": "bf2fd7f924e3823b2272d84b82e78e4e521dae09",
+    "dirty": false
+  },
+  "models": {
+    "gemini-2.0-flash": {
+      "reason": "offline mode: remote adapters disabled",
+      "status": "skipped"
+    },
+    "majority_baseline": {
+      "metadata": {
+        "backend": "synthetic",
+        "effective_mode": "generate",
+        "key": "majority_baseline",
+        "label_counts": {
+          "A": 67,
+          "B": 69,
+          "C": 71,
+          "D": 78
+        },
+        "letter": "D",
+        "scoring_mode": "synthetic",
+        "selected_letter": "D",
+        "source_split": "dev",
+        "supports_logprob": false,
+        "synthetic": true
+      },
+      "status": "prepared"
+    },
+    "qwen2.5-1.5b-instruct": {
+      "metadata": {
+        "backend": "local_hf",
+        "chat_template_id": "chatml",
+        "device": "cpu",
+        "dtype": "float32",
+        "effective_mode": "generate",
+        "fallback_reason": null,
+        "key": "qwen2.5-1.5b-instruct",
+        "letter_token_form": "leading_space",
+        "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "num_parameters": 1543714304,
+        "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "resolved_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "scoring_mode": "generate",
+        "supports_logprob": true
+      },
+      "status": "prepared"
+    },
+    "random_baseline": {
+      "metadata": {
+        "backend": "synthetic",
+        "distribution": "uniform",
+        "effective_mode": "generate",
+        "key": "random_baseline",
+        "requested_revision": "seed-20261213",
+        "scoring_mode": "synthetic",
+        "seed": 20261213,
+        "supports_logprob": false,
+        "synthetic": true
+      },
+      "status": "prepared"
+    },
+    "smollm2-360m-instruct": {
+      "metadata": {
+        "backend": "local_hf",
+        "chat_template_id": "chatml",
+        "device": "cpu",
+        "dtype": "float32",
+        "effective_mode": "generate",
+        "fallback_reason": null,
+        "key": "smollm2-360m-instruct",
+        "letter_token_form": "leading_space",
+        "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "num_parameters": 361821120,
+        "requested_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+        "resolved_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+        "scoring_mode": "generate",
+        "supports_logprob": true
+      },
+      "status": "prepared"
+    }
+  },
+  "n_total": 285,
+  "prompt_id": "zs_v1",
+  "reason": null,
+  "run_id": "433a29021ba7",
+  "sample_manifest_sha256": "8cc20462b24bcd9a504c89542d4f7955fa42d8fe8d1c4c19d506541f213ce2ce",
+  "sample_size_declared": 285,
+  "sessions": [
+    {
+      "exit_code": 0,
+      "finished_at": "2026-12-13T13:51:37Z",
+      "git": {
+        "branch": "main",
+        "commit": "bf2fd7f924e3823b2272d84b82e78e4e521dae09",
+        "dirty": false
+      },
+      "records": 1140,
+      "started_at": "2026-12-13T13:44:15Z",
+      "status": "complete",
+      "wall_s": 441.94
+    }
+  ],
+  "status": "complete",
+  "versions": {
+    "datasets": "5.2.0",
+    "machine": "arm64",
+    "numpy": "2.4.6",
+    "platform": "macOS-14.6-arm64-arm-64bit",
+    "python": "3.11.18",
+    "torch": "2.15.0",
+    "transformers": "5.27.1"
+  },
+  "warnings": []
+}

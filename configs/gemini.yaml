@@ -1,0 +1,39 @@
+# Step 3 / Phase C — Gemini formal run: same 285 test items, dataset revision, sample seed,
+# zero-shot prompt and decoding as configs/main.yaml (reported run 433a29021ba7).
+# Only backend-specific settings differ; they are recorded in the manifest and cache identity.
+sample:
+  preset: main
+  k_per_subject: 5
+  seed: 20261213
+
+dataset:
+  name: cais/mmlu
+  config: all
+  split: test
+  revision: c30699e8356da336a370243923dbaf21066bb9fe
+
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8      # unchanged global value; the Gemini entry overrides it (thinking budget)
+
+runtime:
+  device: cpu
+  timeout_s: 180     # free-tier calls queue for 30-170 s (smoke test)
+  max_retries: 3
+  request_budget: 700   # 285 items + retries; hard stop, never paid fallback
+  max_prompt_tokens: 4096
+  offline: false     # run with HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 so only Gemini uses the network
+
+models:
+  - key: gemini-3.8-flash
+    backend: openai_compat
+    model: gemini-3.8-flash
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    api_key_env: GEMINI_API_KEY
+    max_tokens: 2048
+    min_interval_s: 1.0
+
+paths:
+  runs: runs
+  cache: cache/gemini_main     # fresh cache: every prediction is a live API call

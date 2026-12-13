@@ -1,0 +1,10 @@
+model,question_id,subject,gold,raw_output,parse_reason,letters_seen
+qwen2.5-1.5b-instruct,test/human_aging/6103,human_aging,B,'B6 and B12',no_option_letter,
+smollm2-360m-instruct,test/astronomy/316,astronomy,C,'(C) A neutral atom always has',ambiguous,AC
+smollm2-360m-instruct,test/high_school_government_and_politics/3760,high_school_government_and_politics,A,'(B) A constitutional amendment',ambiguous,AB
+smollm2-360m-instruct,test/high_school_government_and_politics/3822,high_school_government_and_politics,D,"""(C) A governor's failure to""",ambiguous,AC
+smollm2-360m-instruct,test/high_school_microeconomics/4543,high_school_microeconomics,D,'(B) A session at the tanning',ambiguous,AB
+smollm2-360m-instruct,test/high_school_statistics/5525,high_school_statistics,B,"'(C) A randomized block design,'",ambiguous,AC
+smollm2-360m-instruct,test/high_school_world_history/6071,high_school_world_history,C,'(C) A time of intense political',ambiguous,AC
+smollm2-360m-instruct,test/management/6961,management,A,'(C) A structured problem',ambiguous,AC
+smollm2-360m-instruct,test/marketing/7082,marketing,A,'(C) A quality rift.',ambiguous,AC

@@ -1,0 +1,1721 @@
+{
+  "dataset_fingerprint": "436299c1c09696bb",
+  "items": [
+    {
+      "gold": "D",
+      "question_id": "test/abstract_algebra/36",
+      "row_index": 36,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/abstract_algebra/45",
+      "row_index": 45,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/abstract_algebra/60",
+      "row_index": 60,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/abstract_algebra/67",
+      "row_index": 67,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/abstract_algebra/75",
+      "row_index": 75,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/anatomy/105",
+      "row_index": 105,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/anatomy/130",
+      "row_index": 130,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/anatomy/153",
+      "row_index": 153,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/anatomy/188",
+      "row_index": 188,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/anatomy/218",
+      "row_index": 218,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/astronomy/237",
+      "row_index": 237,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/astronomy/247",
+      "row_index": 247,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/astronomy/264",
+      "row_index": 264,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/astronomy/316",
+      "row_index": 316,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/astronomy/386",
+      "row_index": 386,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/business_ethics/394",
+      "row_index": 394,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/business_ethics/400",
+      "row_index": 400,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/business_ethics/475",
+      "row_index": 475,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/business_ethics/482",
+      "row_index": 482,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/business_ethics/485",
+      "row_index": 485,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/clinical_knowledge/505",
+      "row_index": 505,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/clinical_knowledge/594",
+      "row_index": 594,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/clinical_knowledge/626",
+      "row_index": 626,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/clinical_knowledge/666",
+      "row_index": 666,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/clinical_knowledge/750",
+      "row_index": 750,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/college_biology/754",
+      "row_index": 754,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_biology/769",
+      "row_index": 769,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_biology/785",
+      "row_index": 785,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_biology/858",
+      "row_index": 858,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_biology/893",
+      "row_index": 893,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_chemistry/905",
+      "row_index": 905,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_chemistry/910",
+      "row_index": 910,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_chemistry/911",
+      "row_index": 911,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_chemistry/925",
+      "row_index": 925,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/college_chemistry/939",
+      "row_index": 939,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_computer_science/997",
+      "row_index": 997,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/college_computer_science/1020",
+      "row_index": 1020,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_computer_science/1022",
+      "row_index": 1022,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_computer_science/1049",
+      "row_index": 1049,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/college_computer_science/1088",
+      "row_index": 1088,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_mathematics/1098",
+      "row_index": 1098,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_mathematics/1110",
+      "row_index": 1110,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_mathematics/1161",
+      "row_index": 1161,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/college_mathematics/1164",
+      "row_index": 1164,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_mathematics/1180",
+      "row_index": 1180,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/college_medicine/1211",
+      "row_index": 1211,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/college_medicine/1262",
+      "row_index": 1262,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_medicine/1268",
+      "row_index": 1268,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_medicine/1282",
+      "row_index": 1282,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_medicine/1296",
+      "row_index": 1296,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/college_physics/1369",
+      "row_index": 1369,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/college_physics/1381",
+      "row_index": 1381,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_physics/1389",
+      "row_index": 1389,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_physics/1440",
+      "row_index": 1440,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/college_physics/1444",
+      "row_index": 1444,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/computer_security/1472",
+      "row_index": 1472,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/computer_security/1479",
+      "row_index": 1479,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/computer_security/1482",
+      "row_index": 1482,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/computer_security/1511",
+      "row_index": 1511,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/computer_security/1534",
+      "row_index": 1534,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/conceptual_physics/1591",
+      "row_index": 1591,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/conceptual_physics/1673",
+      "row_index": 1673,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/conceptual_physics/1758",
+      "row_index": 1758,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/conceptual_physics/1797",
+      "row_index": 1797,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/conceptual_physics/1802",
+      "row_index": 1802,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/econometrics/1823",
+      "row_index": 1823,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/econometrics/1831",
+      "row_index": 1831,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/econometrics/1860",
+      "row_index": 1860,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/econometrics/1907",
+      "row_index": 1907,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/econometrics/1908",
+      "row_index": 1908,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/electrical_engineering/1931",
+      "row_index": 1931,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/electrical_engineering/1984",
+      "row_index": 1984,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/electrical_engineering/2031",
+      "row_index": 2031,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/electrical_engineering/2037",
+      "row_index": 2037,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/electrical_engineering/2057",
+      "row_index": 2057,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/elementary_mathematics/2187",
+      "row_index": 2187,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/elementary_mathematics/2275",
+      "row_index": 2275,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/elementary_mathematics/2366",
+      "row_index": 2366,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/elementary_mathematics/2409",
+      "row_index": 2409,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/elementary_mathematics/2423",
+      "row_index": 2423,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/formal_logic/2492",
+      "row_index": 2492,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/formal_logic/2509",
+      "row_index": 2509,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/formal_logic/2515",
+      "row_index": 2515,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/formal_logic/2522",
+      "row_index": 2522,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/formal_logic/2528",
+      "row_index": 2528,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/global_facts/2602",
+      "row_index": 2602,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/global_facts/2615",
+      "row_index": 2615,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/global_facts/2629",
+      "row_index": 2629,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/global_facts/2645",
+      "row_index": 2645,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/global_facts/2648",
+      "row_index": 2648,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_biology/2707",
+      "row_index": 2707,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_biology/2714",
+      "row_index": 2714,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_biology/2850",
+      "row_index": 2850,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_biology/2857",
+      "row_index": 2857,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_biology/2922",
+      "row_index": 2922,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_chemistry/3006",
+      "row_index": 3006,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_chemistry/3026",
+      "row_index": 3026,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_chemistry/3095",
+      "row_index": 3095,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_chemistry/3116",
+      "row_index": 3116,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_chemistry/3165",
+      "row_index": 3165,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_computer_science/3192",
+      "row_index": 3192,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_computer_science/3193",
+      "row_index": 3193,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_computer_science/3211",
+      "row_index": 3211,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_computer_science/3241",
+      "row_index": 3241,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_computer_science/3267",
+      "row_index": 3267,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_european_history/3302",
+      "row_index": 3302,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_european_history/3319",
+      "row_index": 3319,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_european_history/3329",
+      "row_index": 3329,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_european_history/3332",
+      "row_index": 3332,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_european_history/3355",
+      "row_index": 3355,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_geography/3465",
+      "row_index": 3465,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_geography/3472",
+      "row_index": 3472,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_geography/3533",
+      "row_index": 3533,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_geography/3603",
+      "row_index": 3603,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_geography/3626",
+      "row_index": 3626,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_government_and_politics/3671",
+      "row_index": 3671,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_government_and_politics/3760",
+      "row_index": 3760,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_government_and_politics/3806",
+      "row_index": 3806,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_government_and_politics/3822",
+      "row_index": 3822,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_government_and_politics/3824",
+      "row_index": 3824,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_macroeconomics/3839",
+      "row_index": 3839,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_macroeconomics/3884",
+      "row_index": 3884,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_macroeconomics/4058",
+      "row_index": 4058,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_macroeconomics/4097",
+      "row_index": 4097,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_macroeconomics/4135",
+      "row_index": 4135,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_mathematics/4291",
+      "row_index": 4291,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_mathematics/4348",
+      "row_index": 4348,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_mathematics/4420",
+      "row_index": 4420,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_mathematics/4442",
+      "row_index": 4442,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_mathematics/4486",
+      "row_index": 4486,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_microeconomics/4520",
+      "row_index": 4520,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_microeconomics/4532",
+      "row_index": 4532,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_microeconomics/4543",
+      "row_index": 4543,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_microeconomics/4682",
+      "row_index": 4682,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_microeconomics/4705",
+      "row_index": 4705,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_physics/4738",
+      "row_index": 4738,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_physics/4761",
+      "row_index": 4761,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_physics/4794",
+      "row_index": 4794,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_physics/4847",
+      "row_index": 4847,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_physics/4850",
+      "row_index": 4850,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_psychology/4983",
+      "row_index": 4983,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_psychology/5014",
+      "row_index": 5014,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_psychology/5194",
+      "row_index": 5194,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_psychology/5315",
+      "row_index": 5315,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_psychology/5326",
+      "row_index": 5326,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_statistics/5525",
+      "row_index": 5525,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_statistics/5607",
+      "row_index": 5607,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_statistics/5618",
+      "row_index": 5618,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_statistics/5620",
+      "row_index": 5620,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_statistics/5632",
+      "row_index": 5632,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_us_history/5678",
+      "row_index": 5678,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_us_history/5708",
+      "row_index": 5708,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_us_history/5735",
+      "row_index": 5735,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_us_history/5759",
+      "row_index": 5759,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_us_history/5834",
+      "row_index": 5834,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/high_school_world_history/5856",
+      "row_index": 5856,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/high_school_world_history/6022",
+      "row_index": 6022,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_world_history/6041",
+      "row_index": 6041,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/high_school_world_history/6071",
+      "row_index": 6071,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/high_school_world_history/6078",
+      "row_index": 6078,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/human_aging/6103",
+      "row_index": 6103,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/human_aging/6128",
+      "row_index": 6128,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/human_aging/6174",
+      "row_index": 6174,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/human_aging/6231",
+      "row_index": 6231,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/human_aging/6246",
+      "row_index": 6246,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/human_sexuality/6316",
+      "row_index": 6316,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/human_sexuality/6364",
+      "row_index": 6364,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/human_sexuality/6386",
+      "row_index": 6386,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/human_sexuality/6404",
+      "row_index": 6404,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/human_sexuality/6439",
+      "row_index": 6439,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/international_law/6448",
+      "row_index": 6448,
+      "subject": "international_law"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/international_law/6483",
+      "row_index": 6483,
+      "subject": "international_law"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/international_law/6498",
+      "row_index": 6498,
+      "subject": "international_law"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/international_law/6507",
+      "row_index": 6507,
+      "subject": "international_law"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/international_law/6509",
+      "row_index": 6509,
+      "subject": "international_law"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/jurisprudence/6579",
+      "row_index": 6579,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/jurisprudence/6589",
+      "row_index": 6589,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/jurisprudence/6611",
+      "row_index": 6611,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/jurisprudence/6643",
+      "row_index": 6643,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/jurisprudence/6657",
+      "row_index": 6657,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/logical_fallacies/6723",
+      "row_index": 6723,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/logical_fallacies/6737",
+      "row_index": 6737,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/logical_fallacies/6743",
+      "row_index": 6743,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/logical_fallacies/6765",
+      "row_index": 6765,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/logical_fallacies/6821",
+      "row_index": 6821,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/machine_learning/6844",
+      "row_index": 6844,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/machine_learning/6845",
+      "row_index": 6845,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/machine_learning/6884",
+      "row_index": 6884,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/machine_learning/6898",
+      "row_index": 6898,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/machine_learning/6912",
+      "row_index": 6912,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/management/6961",
+      "row_index": 6961,
+      "subject": "management"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/management/6962",
+      "row_index": 6962,
+      "subject": "management"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/management/6968",
+      "row_index": 6968,
+      "subject": "management"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/management/6980",
+      "row_index": 6980,
+      "subject": "management"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/management/6994",
+      "row_index": 6994,
+      "subject": "management"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/marketing/7082",
+      "row_index": 7082,
+      "subject": "marketing"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/marketing/7135",
+      "row_index": 7135,
+      "subject": "marketing"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/marketing/7193",
+      "row_index": 7193,
+      "subject": "marketing"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/marketing/7212",
+      "row_index": 7212,
+      "subject": "marketing"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/marketing/7252",
+      "row_index": 7252,
+      "subject": "marketing"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/medical_genetics/7295",
+      "row_index": 7295,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/medical_genetics/7296",
+      "row_index": 7296,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/medical_genetics/7313",
+      "row_index": 7313,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/medical_genetics/7325",
+      "row_index": 7325,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/medical_genetics/7339",
+      "row_index": 7339,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/miscellaneous/7394",
+      "row_index": 7394,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/miscellaneous/7547",
+      "row_index": 7547,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/miscellaneous/7864",
+      "row_index": 7864,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/miscellaneous/7897",
+      "row_index": 7897,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/miscellaneous/8031",
+      "row_index": 8031,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/moral_disputes/8213",
+      "row_index": 8213,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/moral_disputes/8218",
+      "row_index": 8218,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/moral_disputes/8264",
+      "row_index": 8264,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/moral_disputes/8403",
+      "row_index": 8403,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/moral_disputes/8443",
+      "row_index": 8443,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/moral_scenarios/8733",
+      "row_index": 8733,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/moral_scenarios/8794",
+      "row_index": 8794,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/moral_scenarios/8879",
+      "row_index": 8879,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/moral_scenarios/8929",
+      "row_index": 8929,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/moral_scenarios/9330",
+      "row_index": 9330,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/nutrition/9410",
+      "row_index": 9410,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/nutrition/9430",
+      "row_index": 9430,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/nutrition/9486",
+      "row_index": 9486,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/nutrition/9653",
+      "row_index": 9653,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/nutrition/9664",
+      "row_index": 9664,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/philosophy/9718",
+      "row_index": 9718,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/philosophy/9839",
+      "row_index": 9839,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/philosophy/9916",
+      "row_index": 9916,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/philosophy/9940",
+      "row_index": 9940,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/philosophy/9963",
+      "row_index": 9963,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/prehistory/10065",
+      "row_index": 10065,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/prehistory/10115",
+      "row_index": 10115,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/prehistory/10149",
+      "row_index": 10149,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/prehistory/10169",
+      "row_index": 10169,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/prehistory/10203",
+      "row_index": 10203,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_accounting/10387",
+      "row_index": 10387,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/professional_accounting/10396",
+      "row_index": 10396,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_accounting/10417",
+      "row_index": 10417,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/professional_accounting/10496",
+      "row_index": 10496,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/professional_accounting/10611",
+      "row_index": 10611,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/professional_law/10789",
+      "row_index": 10789,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/professional_law/10846",
+      "row_index": 10846,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_law/10889",
+      "row_index": 10889,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/professional_law/11146",
+      "row_index": 11146,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/professional_law/12002",
+      "row_index": 12002,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_medicine/12185",
+      "row_index": 12185,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/professional_medicine/12262",
+      "row_index": 12262,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_medicine/12353",
+      "row_index": 12353,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/professional_medicine/12403",
+      "row_index": 12403,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_medicine/12425",
+      "row_index": 12425,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/professional_psychology/12446",
+      "row_index": 12446,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/professional_psychology/12543",
+      "row_index": 12543,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/professional_psychology/12556",
+      "row_index": 12556,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_psychology/12664",
+      "row_index": 12664,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/professional_psychology/13018",
+      "row_index": 13018,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/public_relations/13068",
+      "row_index": 13068,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/public_relations/13072",
+      "row_index": 13072,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/public_relations/13087",
+      "row_index": 13087,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/public_relations/13112",
+      "row_index": 13112,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/public_relations/13124",
+      "row_index": 13124,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/security_studies/13176",
+      "row_index": 13176,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/security_studies/13263",
+      "row_index": 13263,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/security_studies/13302",
+      "row_index": 13302,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/security_studies/13330",
+      "row_index": 13330,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/security_studies/13365",
+      "row_index": 13365,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/sociology/13426",
+      "row_index": 13426,
+      "subject": "sociology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/sociology/13440",
+      "row_index": 13440,
+      "subject": "sociology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/sociology/13442",
+      "row_index": 13442,
+      "subject": "sociology"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/sociology/13455",
+      "row_index": 13455,
+      "subject": "sociology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/sociology/13471",
+      "row_index": 13471,
+      "subject": "sociology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/us_foreign_policy/13612",
+      "row_index": 13612,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/us_foreign_policy/13666",
+      "row_index": 13666,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/us_foreign_policy/13669",
+      "row_index": 13669,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/us_foreign_policy/13671",
+      "row_index": 13671,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/us_foreign_policy/13681",
+      "row_index": 13681,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/virology/13723",
+      "row_index": 13723,
+      "subject": "virology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/virology/13732",
+      "row_index": 13732,
+      "subject": "virology"
+    },
+    {
+      "gold": "C",
+      "question_id": "test/virology/13763",
+      "row_index": 13763,
+      "subject": "virology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/virology/13816",
+      "row_index": 13816,
+      "subject": "virology"
+    },
+    {
+      "gold": "D",
+      "question_id": "test/virology/13868",
+      "row_index": 13868,
+      "subject": "virology"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/world_religions/13894",
+      "row_index": 13894,
+      "subject": "world_religions"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/world_religions/13908",
+      "row_index": 13908,
+      "subject": "world_religions"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/world_religions/13934",
+      "row_index": 13934,
+      "subject": "world_religions"
+    },
+    {
+      "gold": "A",
+      "question_id": "test/world_religions/13968",
+      "row_index": 13968,
+      "subject": "world_religions"
+    },
+    {
+      "gold": "B",
+      "question_id": "test/world_religions/14014",
+      "row_index": 14014,
+      "subject": "world_religions"
+    }
+  ],
+  "k_per_subject": 5,
+  "sample_size": 285,
+  "seed": 20261213,
+  "sha256": "8cc20462b24bcd9a504c89542d4f7955fa42d8fe8d1c4c19d506541f213ce2ce",
+  "split": "test",
+  "subjects": 57
+}

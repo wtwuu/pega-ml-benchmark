@@ -1,0 +1,39 @@
+# Step 3 / Phase B — Gemini smoke test on the MMLU *dev* split (disjoint from the test
+# items of the formal run), so prompt/extraction checks never touch formal test labels.
+sample:
+  preset: gemini_smoke
+  k_per_subject: 1
+  seed: 20261213
+
+dataset:
+  name: cais/mmlu
+  config: all
+  split: dev
+  revision: c30699e8356da336a370243923dbaf21066bb9fe
+
+decoding:            # identical to configs/main.yaml; Gemini overrides max_tokens per model
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8
+
+runtime:
+  device: cpu
+  timeout_s: 120
+  max_retries: 3
+  request_budget: 60
+  max_prompt_tokens: 4096
+  limit: 12
+  offline: false     # cloud adapter needs the network; run with HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
+
+models:
+  - key: gemini-3.8-flash
+    backend: openai_compat
+    model: gemini-3.8-flash
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    api_key_env: GEMINI_API_KEY
+    max_tokens: 2048          # Gemini 3 cannot disable thinking; 8 tokens would be all thinking
+    min_interval_s: 1.0
+
+paths:
+  runs: runs
+  cache: cache/gemini_smoke

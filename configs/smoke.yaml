@@ -1,0 +1,29 @@
+# Fast development loop: 1 item per subject, synthesised 57-item stratified sample.
+# Also the unit of the offline live demo (spec §5 / AC-19).
+sample:
+  preset: smoke
+  k_per_subject: 1
+  seed: 20261213
+
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8
+
+runtime:
+  device: cpu
+  timeout_s: 60
+  max_prompt_tokens: 4096
+
+models:
+  - key: random_baseline
+    backend: random
+    seed: 20261213
+  - key: qwen2.5-1.5b-instruct
+    backend: local_hf
+    model_id: Qwen/Qwen2.5-1.5B-Instruct
+    revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306   # local snapshot (needed to resume)
+  - key: smollm2-360m-instruct
+    backend: local_hf
+    model_id: HuggingFaceTB/SmolLM2-360M-Instruct
+    revision: a10cc1512eabd3dde888204e902eca88bddb4951   # local snapshot (needed to resume)

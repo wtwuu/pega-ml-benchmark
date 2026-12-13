@@ -1,0 +1,31 @@
+# Offline live demo: fixed head of the deterministic smoke sample (SPEC §5).
+
+sample:
+  preset: demo
+  k_per_subject: 1
+  seed: 20261213
+
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8
+
+runtime:
+  device: cpu
+  limit: 6        # fixed because the smoke sample is deterministic
+  offline: true
+  force: true     # a live demo must show real inference, not a replay
+
+models:
+  - key: random_baseline
+    backend: random
+    seed: 20261213
+  - key: smollm2-360m-instruct
+    backend: local_hf
+    model_id: HuggingFaceTB/SmolLM2-360M-Instruct
+    revision: a10cc1512eabd3dde888204e902eca88bddb4951   # local snapshot (needed to resume)
+
+# Demo keeps its own cache so it never replays the smoke run's answers. Repeat demos
+# replay *this* cache (no measured latency); `rm -rf cache/demo` forces fresh inference.
+paths:
+  cache: cache/demo

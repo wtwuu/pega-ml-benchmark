@@ -1,0 +1,13 @@
+# Pinned for the environment documented in docs/env.md.
+# macOS (Apple silicon) + Python 3.11 -> CPU/MPS only, no CUDA wheels needed.
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+datasets==5.2.0
+huggingface_hub==2.7.0
+numpy==2.4.6
+PyYAML==6.0.4
+matplotlib==3.11.2
+openai==3.68.0
+pytest==9.2.0

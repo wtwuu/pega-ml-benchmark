@@ -1,0 +1,12 @@
+Observed 429 response, transcribed from a terminal session on 2026-12-13 (native generateContent
+endpoint, model gemini-3.8-flash, ~23:30 local). NOT stored by the pipeline; credentials not included.
+The OpenAI-compatible endpoint returned an empty-body 429 for the same request.
+
+"You exceeded your current quota, please check your plan and billing details. ...
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests,
+  limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded
+  on Free Tier. ... Please retry in 16h21m7s."
+quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier   status: RESOURCE_EXHAUSTED
+
+Gemma 4 31B preflight (5 calls, 2026-12-13 ~23:42-23:44): HTTP 503 x3 (one after ~50 s); successful
+calls took 22.8 s, 29.4 s and 30.9 s. Inline <thought> blocks in replies.

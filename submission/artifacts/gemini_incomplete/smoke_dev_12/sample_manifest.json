@@ -1,0 +1,353 @@
+{
+  "dataset_fingerprint": "ca7a71e4c243f30b",
+  "items": [
+    {
+      "gold": "C",
+      "question_id": "dev/abstract_algebra/2",
+      "row_index": 2,
+      "subject": "abstract_algebra"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/anatomy/7",
+      "row_index": 7,
+      "subject": "anatomy"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/astronomy/12",
+      "row_index": 12,
+      "subject": "astronomy"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/business_ethics/19",
+      "row_index": 19,
+      "subject": "business_ethics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/clinical_knowledge/23",
+      "row_index": 23,
+      "subject": "clinical_knowledge"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/college_biology/29",
+      "row_index": 29,
+      "subject": "college_biology"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/college_chemistry/33",
+      "row_index": 33,
+      "subject": "college_chemistry"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/college_computer_science/39",
+      "row_index": 39,
+      "subject": "college_computer_science"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/college_mathematics/40",
+      "row_index": 40,
+      "subject": "college_mathematics"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/college_medicine/45",
+      "row_index": 45,
+      "subject": "college_medicine"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/college_physics/52",
+      "row_index": 52,
+      "subject": "college_physics"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/computer_security/56",
+      "row_index": 56,
+      "subject": "computer_security"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/conceptual_physics/62",
+      "row_index": 62,
+      "subject": "conceptual_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/econometrics/69",
+      "row_index": 69,
+      "subject": "econometrics"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/electrical_engineering/70",
+      "row_index": 70,
+      "subject": "electrical_engineering"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/elementary_mathematics/75",
+      "row_index": 75,
+      "subject": "elementary_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/formal_logic/80",
+      "row_index": 80,
+      "subject": "formal_logic"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/global_facts/85",
+      "row_index": 85,
+      "subject": "global_facts"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/high_school_biology/90",
+      "row_index": 90,
+      "subject": "high_school_biology"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/high_school_chemistry/96",
+      "row_index": 96,
+      "subject": "high_school_chemistry"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/high_school_computer_science/102",
+      "row_index": 102,
+      "subject": "high_school_computer_science"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/high_school_european_history/109",
+      "row_index": 109,
+      "subject": "high_school_european_history"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/high_school_geography/110",
+      "row_index": 110,
+      "subject": "high_school_geography"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/high_school_government_and_politics/117",
+      "row_index": 117,
+      "subject": "high_school_government_and_politics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/high_school_macroeconomics/124",
+      "row_index": 124,
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/high_school_mathematics/125",
+      "row_index": 125,
+      "subject": "high_school_mathematics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/high_school_microeconomics/131",
+      "row_index": 131,
+      "subject": "high_school_microeconomics"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/high_school_physics/135",
+      "row_index": 135,
+      "subject": "high_school_physics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/high_school_psychology/144",
+      "row_index": 144,
+      "subject": "high_school_psychology"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/high_school_statistics/149",
+      "row_index": 149,
+      "subject": "high_school_statistics"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/high_school_us_history/153",
+      "row_index": 153,
+      "subject": "high_school_us_history"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/high_school_world_history/155",
+      "row_index": 155,
+      "subject": "high_school_world_history"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/human_aging/162",
+      "row_index": 162,
+      "subject": "human_aging"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/human_sexuality/165",
+      "row_index": 165,
+      "subject": "human_sexuality"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/international_law/171",
+      "row_index": 171,
+      "subject": "international_law"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/jurisprudence/175",
+      "row_index": 175,
+      "subject": "jurisprudence"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/logical_fallacies/180",
+      "row_index": 180,
+      "subject": "logical_fallacies"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/machine_learning/186",
+      "row_index": 186,
+      "subject": "machine_learning"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/management/193",
+      "row_index": 193,
+      "subject": "management"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/marketing/196",
+      "row_index": 196,
+      "subject": "marketing"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/medical_genetics/204",
+      "row_index": 204,
+      "subject": "medical_genetics"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/miscellaneous/205",
+      "row_index": 205,
+      "subject": "miscellaneous"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/moral_disputes/214",
+      "row_index": 214,
+      "subject": "moral_disputes"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/moral_scenarios/215",
+      "row_index": 215,
+      "subject": "moral_scenarios"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/nutrition/220",
+      "row_index": 220,
+      "subject": "nutrition"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/philosophy/228",
+      "row_index": 228,
+      "subject": "philosophy"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/prehistory/232",
+      "row_index": 232,
+      "subject": "prehistory"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/professional_accounting/237",
+      "row_index": 237,
+      "subject": "professional_accounting"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/professional_law/242",
+      "row_index": 242,
+      "subject": "professional_law"
+    },
+    {
+      "gold": "C",
+      "question_id": "dev/professional_medicine/249",
+      "row_index": 249,
+      "subject": "professional_medicine"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/professional_psychology/254",
+      "row_index": 254,
+      "subject": "professional_psychology"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/public_relations/256",
+      "row_index": 256,
+      "subject": "public_relations"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/security_studies/260",
+      "row_index": 260,
+      "subject": "security_studies"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/sociology/265",
+      "row_index": 265,
+      "subject": "sociology"
+    },
+    {
+      "gold": "A",
+      "question_id": "dev/us_foreign_policy/270",
+      "row_index": 270,
+      "subject": "us_foreign_policy"
+    },
+    {
+      "gold": "D",
+      "question_id": "dev/virology/278",
+      "row_index": 278,
+      "subject": "virology"
+    },
+    {
+      "gold": "B",
+      "question_id": "dev/world_religions/280",
+      "row_index": 280,
+      "subject": "world_religions"
+    }
+  ],
+  "k_per_subject": 1,
+  "sample_size": 57,
+  "seed": 20261213,
+  "sha256": "ee02a436dfc1a54cb4c8d5f30ca95c9c09befc71879f97ad14c3b96375a3e0a8",
+  "split": "dev",
+  "subjects": 57
+}

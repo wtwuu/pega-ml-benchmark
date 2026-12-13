@@ -1,0 +1,51 @@
+# Main benchmark v2 (majority-dev): 5 items per subject (285 items).
+# v2 pins dataset/model snapshots and derives the majority letter from the dev split.
+# The v1 run (34db4668ffe5) remains untouched under runs/ and in analysis/.
+sample:
+  preset: main
+  k_per_subject: 5
+  seed: 20261213
+
+# Pinned to the local snapshot commit so replay does not depend on "main".
+dataset:
+  name: cais/mmlu
+  config: all
+  split: test
+  revision: c30699e8356da336a370243923dbaf21066bb9fe
+
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 8
+
+runtime:
+  device: cpu
+  timeout_s: 60
+  max_retries: 3
+  request_budget: 400
+  max_prompt_tokens: 4096
+  offline: true            # every asset below is in the local HF cache
+
+models:
+  - key: random_baseline
+    backend: random
+    seed: 20261213
+  - key: qwen2.5-1.5b-instruct
+    backend: local_hf
+    model_id: Qwen/Qwen2.5-1.5B-Instruct
+    revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306   # local snapshot
+    scoring_mode: generate      # ADR-03: one mode for the whole main table
+  - key: smollm2-360m-instruct
+    backend: local_hf
+    model_id: HuggingFaceTB/SmolLM2-360M-Instruct
+    revision: a10cc1512eabd3dde888204e902eca88bddb4951   # local snapshot
+    scoring_mode: generate
+  # Optional external reference (cut #1). Skipped automatically without GEMINI_API_KEY.
+  - key: gemini-2.0-flash
+    backend: openai_compat
+    model: gemini-2.0-flash
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    api_key_env: GEMINI_API_KEY
+  - key: majority_baseline
+    backend: majority
+    source_split: dev        # letter = modal gold letter of the 285-item dev split

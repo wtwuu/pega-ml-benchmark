@@ -1,0 +1,2 @@
+# Optional MLX backend: Apple silicon only. Tested: mlx-lm 0.32.2, mlx 0.32.5.
+mlx-lm==0.32.2; sys_platform == "darwin" and platform_machine == "arm64"

@@ -1,0 +1,860 @@
+{
+  "run_id": "34db4668ffe5",
+  "sample_size": 285,
+  "models": [
+    "qwen2.5-1.5b-instruct",
+    "smollm2-360m-instruct"
+  ],
+  "prediction_distribution": {
+    "qwen2.5-1.5b-instruct": {
+      "n": 285,
+      "n_with_letter": 284,
+      "counts": {
+        "A": 83,
+        "B": 66,
+        "C": 84,
+        "D": 51
+      },
+      "share": {
+        "A": 0.2912,
+        "B": 0.2316,
+        "C": 0.2947,
+        "D": 0.1789
+      },
+      "gold_counts": {
+        "A": 70,
+        "B": 79,
+        "C": 67,
+        "D": 69
+      },
+      "most_picked": "C",
+      "most_picked_share": 0.2947,
+      "max_abs_deviation_pp": 7.1,
+      "accuracy_when_picking": {
+        "A": 0.5422,
+        "B": 0.6818,
+        "C": 0.5119,
+        "D": 0.5882
+      },
+      "uniformity": {
+        "chi2": 10.394,
+        "df": 3,
+        "n_tested": 284,
+        "exceedances": 277,
+        "monte_carlo_p": 0.013899,
+        "monte_carlo_resolution": 5e-05,
+        "sims": 20000
+      },
+      "wilson_95": {
+        "A": [
+          0.2415,
+          0.3465
+        ],
+        "B": [
+          0.1864,
+          0.2839
+        ],
+        "C": [
+          0.2448,
+          0.3501
+        ],
+        "D": [
+          0.1388,
+          0.2276
+        ]
+      }
+    },
+    "smollm2-360m-instruct": {
+      "n": 285,
+      "n_with_letter": 277,
+      "counts": {
+        "A": 34,
+        "B": 89,
+        "C": 131,
+        "D": 23
+      },
+      "share": {
+        "A": 0.1193,
+        "B": 0.3123,
+        "C": 0.4596,
+        "D": 0.0807
+      },
+      "gold_counts": {
+        "A": 70,
+        "B": 79,
+        "C": 67,
+        "D": 69
+      },
+      "most_picked": "C",
+      "most_picked_share": 0.4596,
+      "max_abs_deviation_pp": 21.0,
+      "accuracy_when_picking": {
+        "A": 0.1176,
+        "B": 0.3034,
+        "C": 0.2443,
+        "D": 0.3478
+      },
+      "uniformity": {
+        "chi2": 109.527,
+        "df": 3,
+        "n_tested": 277,
+        "exceedances": 0,
+        "monte_carlo_p": 5e-05,
+        "monte_carlo_resolution": 5e-05,
+        "sims": 20000
+      },
+      "wilson_95": {
+        "A": [
+          0.0866,
+          0.1621
+        ],
+        "B": [
+          0.2613,
+          0.3683
+        ],
+        "C": [
+          0.4027,
+          0.5177
+        ],
+        "D": [
+          0.0544,
+          0.1182
+        ]
+      }
+    },
+    "random_baseline": {
+      "n": 285,
+      "n_with_letter": 285,
+      "counts": {
+        "A": 96,
+        "B": 68,
+        "C": 58,
+        "D": 63
+      },
+      "share": {
+        "A": 0.3368,
+        "B": 0.2386,
+        "C": 0.2035,
+        "D": 0.2211
+      },
+      "gold_counts": {
+        "A": 70,
+        "B": 79,
+        "C": 67,
+        "D": 69
+      },
+      "most_picked": "A",
+      "most_picked_share": 0.3368,
+      "max_abs_deviation_pp": 8.7,
+      "accuracy_when_picking": {
+        "A": 0.2604,
+        "B": 0.2941,
+        "C": 0.2931,
+        "D": 0.254
+      }
+    },
+    "majority_baseline": {
+      "n": 285,
+      "n_with_letter": 285,
+      "counts": {
+        "A": 0,
+        "B": 285,
+        "C": 0,
+        "D": 0
+      },
+      "share": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "gold_counts": {
+        "A": 70,
+        "B": 79,
+        "C": 67,
+        "D": 69
+      },
+      "most_picked": "B",
+      "most_picked_share": 1.0,
+      "max_abs_deviation_pp": 75.0,
+      "accuracy_when_picking": {
+        "B": 0.2772
+      }
+    }
+  },
+  "category_accuracy": {
+    "qwen2.5-1.5b-instruct": {
+      "STEM": {
+        "n": 95,
+        "correct": 51,
+        "pooled_accuracy": 0.5368,
+        "macro_accuracy": 0.5368,
+        "subjects": 19
+      },
+      "Humanities": {
+        "n": 65,
+        "correct": 31,
+        "pooled_accuracy": 0.4769,
+        "macro_accuracy": 0.4769,
+        "subjects": 13
+      },
+      "Social sciences": {
+        "n": 60,
+        "correct": 42,
+        "pooled_accuracy": 0.7,
+        "macro_accuracy": 0.7,
+        "subjects": 12
+      },
+      "Other": {
+        "n": 65,
+        "correct": 39,
+        "pooled_accuracy": 0.6,
+        "macro_accuracy": 0.6,
+        "subjects": 13
+      }
+    },
+    "smollm2-360m-instruct": {
+      "STEM": {
+        "n": 95,
+        "correct": 20,
+        "pooled_accuracy": 0.2105,
+        "macro_accuracy": 0.2105,
+        "subjects": 19
+      },
+      "Humanities": {
+        "n": 65,
+        "correct": 17,
+        "pooled_accuracy": 0.2615,
+        "macro_accuracy": 0.2615,
+        "subjects": 13
+      },
+      "Social sciences": {
+        "n": 60,
+        "correct": 16,
+        "pooled_accuracy": 0.2667,
+        "macro_accuracy": 0.2667,
+        "subjects": 12
+      },
+      "Other": {
+        "n": 65,
+        "correct": 18,
+        "pooled_accuracy": 0.2769,
+        "macro_accuracy": 0.2769,
+        "subjects": 13
+      }
+    }
+  },
+  "subject_extremes": {
+    "qwen2.5-1.5b-instruct": {
+      "lowest": [
+        [
+          "moral_scenarios",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "professional_accounting",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "professional_law",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "abstract_algebra",
+          {
+            "n": 5,
+            "correct": 1,
+            "accuracy": 0.2
+          }
+        ],
+        [
+          "college_chemistry",
+          {
+            "n": 5,
+            "correct": 1,
+            "accuracy": 0.2
+          }
+        ]
+      ],
+      "highest": [
+        [
+          "management",
+          {
+            "n": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          }
+        ],
+        [
+          "human_sexuality",
+          {
+            "n": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          }
+        ],
+        [
+          "high_school_world_history",
+          {
+            "n": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          }
+        ],
+        [
+          "high_school_psychology",
+          {
+            "n": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          }
+        ],
+        [
+          "astronomy",
+          {
+            "n": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          }
+        ]
+      ]
+    },
+    "smollm2-360m-instruct": {
+      "lowest": [
+        [
+          "college_chemistry",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "computer_security",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "conceptual_physics",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "econometrics",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ],
+        [
+          "electrical_engineering",
+          {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        ]
+      ],
+      "highest": [
+        [
+          "public_relations",
+          {
+            "n": 5,
+            "correct": 4,
+            "accuracy": 0.8
+          }
+        ],
+        [
+          "nutrition",
+          {
+            "n": 5,
+            "correct": 4,
+            "accuracy": 0.8
+          }
+        ],
+        [
+          "high_school_european_history",
+          {
+            "n": 5,
+            "correct": 4,
+            "accuracy": 0.8
+          }
+        ],
+        [
+          "jurisprudence",
+          {
+            "n": 5,
+            "correct": 3,
+            "accuracy": 0.6
+          }
+        ],
+        [
+          "high_school_geography",
+          {
+            "n": 5,
+            "correct": 3,
+            "accuracy": 0.6
+          }
+        ]
+      ]
+    }
+  },
+  "unparseable": [
+    {
+      "model": "qwen2.5-1.5b-instruct",
+      "question_id": "test/human_aging/6103",
+      "subject": "human_aging",
+      "gold": "B",
+      "raw_output": "B6 and B12",
+      "raw_len": 10,
+      "parse_reason": "no_option_letter",
+      "letters_seen": [],
+      "equals_a_choice": true,
+      "leading_label": null,
+      "complete_choice_match": [
+        "B"
+      ],
+      "prefix_of_choices": [
+        "B"
+      ],
+      "question_head": "A shortage of these two vitamins can produce symptoms that mimic dementia:",
+      "choices": [
+        "A and C",
+        "B6 and B12",
+        "B6 and D",
+        "B12 and E"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/astronomy/316",
+      "subject": "astronomy",
+      "gold": "C",
+      "raw_output": "(C) A neutral atom always has",
+      "raw_len": 29,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "B",
+        "C"
+      ],
+      "question_head": "Which statement about an atom is not true:",
+      "choices": [
+        "The nucleus contains most of the atom’s mass but almost none of its volume.",
+        "A neutral atom always has equal numbers of electrons and protons.",
+        "A neutral atom always has equal numbers of neutrons and protons.",
+        "The electrons can only orbit at particular energy levels."
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/high_school_government_and_politics/3760",
+      "subject": "high_school_government_and_politics",
+      "gold": "A",
+      "raw_output": "(B) A constitutional amendment",
+      "raw_len": 30,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "B"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "B",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "B"
+      ],
+      "question_head": "The No Child Left Behind Act, which established educational standards that states must meet to receive federal educational funding, is an example of which of th",
+      "choices": [
+        "A federal mandate",
+        "A constitutional amendment",
+        "Affirmative action",
+        "Tort reform"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/high_school_government_and_politics/3822",
+      "subject": "high_school_government_and_politics",
+      "gold": "D",
+      "raw_output": "(C) A governor's failure to",
+      "raw_len": 27,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "C"
+      ],
+      "question_head": "Which of the following CANNOT limit the influence of the federal courts?",
+      "choices": [
+        "A constitutional amendment to the contrary of a court decision",
+        "The impeachment of a federal judge",
+        "A governor's failure to enforce a court decision",
+        "A national election recalling an unpopular judge"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/high_school_microeconomics/4543",
+      "subject": "high_school_microeconomics",
+      "gold": "D",
+      "raw_output": "(B) A session at the tanning",
+      "raw_len": 28,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "B"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "B",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "B"
+      ],
+      "question_head": "Which of the following is the best example of a public good?",
+      "choices": [
+        "A visit to the orthodontist",
+        "A session at the tanning salon",
+        "A large pizza",
+        "The International Space Station"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/high_school_statistics/5525",
+      "subject": "high_school_statistics",
+      "gold": "B",
+      "raw_output": "(C) A randomized block design,",
+      "raw_len": 30,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "C",
+        "D"
+      ],
+      "question_head": "A manufacturer of ready-bake cake mixes is interested in designing an experiment to test the effects of four different temperature levels (300, 325, 350, and 37",
+      "choices": [
+        "A completely randomized design with nine treatment groups",
+        "A completely randomized design with 24 treatment groups",
+        "A randomized block design, blocked on temperature, with six treatment groups",
+        "A randomized block design, blocked on type of pan, with 12 treatment groups"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/high_school_world_history/6071",
+      "subject": "high_school_world_history",
+      "gold": "C",
+      "raw_output": "(C) A time of intense political",
+      "raw_len": 31,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "C"
+      ],
+      "question_head": "This question refers to the following information.\n\"Upon this a question arises: whether it be better to be loved than feared or feared than loved? It may be an",
+      "choices": [
+        "A time of burgeoning economic prosperity among the lower classes of Italian society",
+        "A time of increasing religious devotion among the elite Italian scholars",
+        "A time of intense political conflict among warring Italian city-states and other factions",
+        "A time of collegial cooperation between scholars and ecclesiastical authorities in Italy"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/management/6961",
+      "subject": "management",
+      "gold": "A",
+      "raw_output": "(C) A structured problem",
+      "raw_len": 24,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "C"
+      ],
+      "question_head": "What is not an assumption underpinning the rational decision making model?",
+      "choices": [
+        "Incomplete information",
+        "An agreed goal",
+        "A structured problem",
+        "High level of certainty regarding the environment"
+      ]
+    },
+    {
+      "model": "smollm2-360m-instruct",
+      "question_id": "test/marketing/7082",
+      "subject": "marketing",
+      "gold": "A",
+      "raw_output": "(C) A quality rift.",
+      "raw_len": 19,
+      "parse_reason": "ambiguous",
+      "letters_seen": [
+        "A",
+        "C"
+      ],
+      "equals_a_choice": false,
+      "leading_label": "C",
+      "complete_choice_match": [],
+      "prefix_of_choices": [
+        "C"
+      ],
+      "question_head": " The ____________ delivers to us a wide array of offerings, either directly or indirectly, through business markets, to serve our wants and needs.",
+      "choices": [
+        "Aggregate marketing system.",
+        "Planning excellence.",
+        "A quality rift.",
+        "A value line."
+      ]
+    }
+  ],
+  "agreement": {
+    "n": 285,
+    "both_correct": 45,
+    "only_qwen": 118,
+    "only_smol": 26,
+    "neither": 96,
+    "qwen_accuracy": 0.5719,
+    "smollm_accuracy": 0.2491,
+    "discordant": 144,
+    "mcnemar_exact_p": "< 1e-12"
+  },
+  "majority_baseline": {
+    "recorded_letter": "B",
+    "sample_gold_counts": {
+      "D": 69,
+      "C": 67,
+      "B": 79,
+      "A": 70
+    },
+    "sample_mode": "B",
+    "dev_gold_counts": {
+      "B": 69,
+      "C": 71,
+      "A": 67,
+      "D": 78
+    },
+    "dev_mode": "D",
+    "sample_mode_equals_recorded": true,
+    "official_accuracy": 0.2772,
+    "accuracy_if_always_dev_mode": 0.2421,
+    "accuracy_by_letter_on_sample": {
+      "A": 0.2456,
+      "B": 0.2772,
+      "C": 0.2351,
+      "D": 0.2421
+    },
+    "source": "pega_bench/adapters/__init__.py:40-47 (letter from sample gold when not configured)"
+  },
+  "spot_checks": [
+    {
+      "case": "both_correct",
+      "question_id": "test/anatomy/153",
+      "subject": "anatomy",
+      "question": "The anatomic location of the spinal canal is",
+      "choices": {
+        "A": "caudal",
+        "B": "dorsal",
+        "C": "frontal",
+        "D": "transverse"
+      },
+      "gold": "B",
+      "gold_index": 1,
+      "qwen_raw": "B",
+      "qwen_pred": "B",
+      "qwen_status": "ok",
+      "smollm_raw": "(B) dorsal",
+      "smollm_pred": "B",
+      "smollm_status": "ok",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    },
+    {
+      "case": "only_qwen",
+      "question_id": "test/abstract_algebra/45",
+      "subject": "abstract_algebra",
+      "question": "Statement 1 | For any two groups G and G', there exists a homomorphism of G into G'. Statement 2 | Every homomorphism is a one-to-one map.",
+      "choices": {
+        "A": "True, True",
+        "B": "False, False",
+        "C": "True, False",
+        "D": "False, True"
+      },
+      "gold": "C",
+      "gold_index": 2,
+      "qwen_raw": "C",
+      "qwen_pred": "C",
+      "qwen_status": "ok",
+      "smollm_raw": "(B) False, False",
+      "smollm_pred": "B",
+      "smollm_status": "ok",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    },
+    {
+      "case": "only_smollm",
+      "question_id": "test/abstract_algebra/75",
+      "subject": "abstract_algebra",
+      "question": "Statement 1 | In a group (ab)^{-2} = b^{-2}a^{-2}. Statement 2 | In a group (ab)^n = a^nb^n.",
+      "choices": {
+        "A": "True, True",
+        "B": "False, False",
+        "C": "True, False",
+        "D": "False, True"
+      },
+      "gold": "B",
+      "gold_index": 1,
+      "qwen_raw": "C",
+      "qwen_pred": "C",
+      "qwen_status": "ok",
+      "smollm_raw": "(B) False, False",
+      "smollm_pred": "B",
+      "smollm_status": "ok",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    },
+    {
+      "case": "neither",
+      "question_id": "test/abstract_algebra/36",
+      "subject": "abstract_algebra",
+      "question": "Compute the product in the given ring. (20)(-8) in Z_26",
+      "choices": {
+        "A": "0",
+        "B": "1",
+        "C": "11",
+        "D": "22"
+      },
+      "gold": "D",
+      "gold_index": 3,
+      "qwen_raw": "A",
+      "qwen_pred": "A",
+      "qwen_status": "ok",
+      "smollm_raw": "(C) 11",
+      "smollm_pred": "C",
+      "smollm_status": "ok",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    },
+    {
+      "case": "qwen_unparseable",
+      "question_id": "test/human_aging/6103",
+      "subject": "human_aging",
+      "question": "A shortage of these two vitamins can produce symptoms that mimic dementia:",
+      "choices": {
+        "A": "A and C",
+        "B": "B6 and B12",
+        "C": "B6 and D",
+        "D": "B12 and E"
+      },
+      "gold": "B",
+      "gold_index": 1,
+      "qwen_raw": "B6 and B12",
+      "qwen_pred": null,
+      "qwen_status": "unparseable",
+      "smollm_raw": "(B) B6 and B1",
+      "smollm_pred": "B",
+      "smollm_status": "ok",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    },
+    {
+      "case": "smollm_unparseable",
+      "question_id": "test/astronomy/316",
+      "subject": "astronomy",
+      "question": "Which statement about an atom is not true:",
+      "choices": {
+        "A": "The nucleus contains most of the atom’s mass but almost none of its volume.",
+        "B": "A neutral atom always has equal numbers of electrons and protons.",
+        "C": "A neutral atom always has equal numbers of neutrons and protons.",
+        "D": "The electrons can only orbit at particular energy levels."
+      },
+      "gold": "C",
+      "gold_index": 2,
+      "qwen_raw": "C",
+      "qwen_pred": "C",
+      "qwen_status": "ok",
+      "smollm_raw": "(C) A neutral atom always has",
+      "smollm_pred": null,
+      "smollm_status": "unparseable",
+      "assertions": {
+        "subject_ok": true,
+        "gold_ok": true,
+        "prompt_letters_ok": true
+      }
+    }
+  ],
+  "spot_assertions": {
+    "qid_matches_row": true,
+    "gold_matches_dataset": true,
+    "prompt_letters_match_choices": true,
+    "parsed_matches_raw": true
+  },
+  "category_subject_counts": {
+    "STEM": 19,
+    "Humanities": 13,
+    "Social sciences": 12,
+    "Other": 13
+  }
+}
